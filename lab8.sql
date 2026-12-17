@@ -20,4 +20,4 @@ select kopia_emploi.FIRST_NAME, kopia_emploi.LAST_NAME, kopia_emploi.DATE_OF_EMP
 select max(kopia_order.ORDER_DATE) - min(kopia_order.ORDER_DATE) from kopia_order group by kopia_order.CLIENT_ID;
 
 #zad3
-select kopia_client.SHORT_NAME, group_concat(kopia_cad.STREET separator ', ') from kopia_client join kopia_cad on kopia_client.CLIENT_ID=kopia_cad.CLIENT_ID;
+select kopia_client.SHORT_NAME, group_concat(kopia_cad.STREET separator ', ') from kopia_client join kopia_cad on kopia_client.CLIENT_ID=kopia_cad.CLIENT_ID group by kopia_client.SHORT_NAME;
